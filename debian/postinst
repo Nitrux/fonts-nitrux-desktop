@@ -7,7 +7,7 @@
 # -- Add powerline fonts.
 
 git clone https://github.com/powerline/fonts /tmp/powerline-fonts
-cp -r /tmp/powerline-fonts/Terminus/PSF/*.psf.gz /usr/share/consolefonts
+cp -R /tmp/powerline-fonts/Terminus/PSF/*.psf.gz /usr/share/consolefonts
 rm -r /tmp/powerline-fonts
 
 
